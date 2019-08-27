@@ -1,7 +1,8 @@
+
 ---
 
-| **time** | :tea: | :mount_fuji: |
-| --- | --- | --- | 
+| **time** | :tea: | :mount_fuji: | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 | **am** | **pm** | :bike: |
 | **12:00** |  | :clock12: |
 | **12:30** |  | :clock1230: |
