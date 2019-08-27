@@ -1,4 +1,4 @@
-| home page |
+| :house_with_garden: home page |
 | --- | 
 | [wwww.yukonevents.ca](wwww.yukonevents.ca) |
 
