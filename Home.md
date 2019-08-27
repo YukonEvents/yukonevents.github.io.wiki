@@ -1,7 +1,8 @@
 | home page |
 | --- | 
-| wwww.yukonevents.ca |
+| `wwww.yukonevents.ca` |
 
+![map](https://lh6.googleusercontent.com/oked1kZ7Ig8ya3GrVGmepHK9DpGdIIYEkSP33WpSyWLJSlyi_tcU_3uMFloSH5RrKU7fwzO3=w371)
 
 
 ---
