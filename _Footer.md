@@ -52,5 +52,19 @@
 |  | **12:00** | :clock12: |
 |  | **12:30** | :clock1230: |
 
+---
+
+| week | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
+| --- | --- | --- | --- | --- | --- | --- | --- | 
+| :one: |
+| :two: |
+| :three: |
+| :four: |
+| :five: |
+| :six: |
+
+---
 
 https://github.com/YukonEvents/yukonevents.github.io/wiki/
+
+---
