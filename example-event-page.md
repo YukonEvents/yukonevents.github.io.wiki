@@ -1,1 +1,17 @@
-![map](https://lh6.googleusercontent.com/Z3xrCZIu2NvNScmII97R9g6cRiFDfSEqUQ8SuADY-JPtzn3e9_0ZBaL2HaGU1J4i5ZHZmeW8Bg=w371)
+---
+
+# create an event page 
+
+[![event photo](http://bit.ly/_logo_jpg)](http://bit.ly/_edit_code)
+
+| **event**         | **information**     |
+| --- | ---| 
+| **name**         | how to code          | 
+| **time**         | 12:00 post meridiem  | 
+| **date**         | august 25, 2019      |
+| **area**         | miles canyon         | 
+| **link**         | [url address](http://bit.ly/_edit_code) |
+
+[![map](https://lh4.googleusercontent.com/74nCYBdXGMcfPC65rjjbRJVbP4h5uyr3v9XNYa9F3z0YvhZfVaoSNNe7IKmEA8uJQk76VUhTFw=w371)](http://bit.ly/_edit_code)
+
+---
